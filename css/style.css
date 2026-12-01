@@ -1,9 +1,3 @@
-/* ==========================================================================
-   Pearl — Dental & Cosmetic Dentistry Template
-   Custom design layer over Bootstrap 5
-   Palette: fresh clinical teal + warm coral, generous white
-   Type: Baloo 2 (soft rounded display) + Mulish (humanist body)
-   ========================================================================== */
 
 :root {
   /* Brand — teal */
@@ -692,3 +686,23 @@ textarea.form-control { min-height: 120px; resize: vertical; }
 .mt-tight { margin-top: 2.2rem; }
 .text-center { text-align: center; }
 .d-grid-gap { display: grid; gap: 1rem; }
+
+
+/* --------------------------------------------------------------------------
+   WhatsApp floating button
+   -------------------------------------------------------------------------- */
+.wa-float {
+  position: fixed; right: 18px; bottom: 18px; z-index: 1200;
+  width: 56px; height: 56px; border-radius: 50%;
+  background: #25d366; color: #fff;
+  display: grid; place-items: center;
+  box-shadow: 0 10px 24px -8px rgba(0, 0, 0, .4);
+  transition: transform .2s ease;
+}
+.wa-float:hover, .wa-float:focus { color: #fff; transform: translateY(-3px) scale(1.04); }
+
+/* Top bar on small phones: stack phone and offer instead of cramming them */
+@media (max-width: 575.98px) {
+  .topbar .container { flex-direction: column; gap: .3rem; }
+  .topbar-offer { font-size: .82rem; text-align: center; }
+}
